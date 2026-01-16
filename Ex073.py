@@ -1,0 +1,10 @@
+lista = 'Flamengo', 'Cruzeiro', 'Bragantino', 'Palmeiras', 'Fluminense', 'Botafogo', 'Bahia', 'Mirassol', 'Atlético-MG', 'Céara-SC', 'Corinthians', 'Grêmio', 'São Paulo', 'Internacional', 'Vasco', 'EC Vitória', 'Fortaleza', 'Santos', 'Juventude', 'Sport'
+print('-=' * 15)
+print('Lista de times do Brasileirão: {}'.format(lista[1:]))
+print('-=' * 15)
+print('Os 5 primeiros são: {}'.format(lista[0:5]))
+print('-=' * 15)
+print('Os 4 últimos são: {}'.format(lista[-4:]))
+print('-=' * 15)
+print('Times em ordem alfabética: {}'.format(sorted(lista)))
+print('O Sport está na posição: {}'.format(lista.index('Sport')+1))
